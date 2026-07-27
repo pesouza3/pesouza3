@@ -20,4 +20,4 @@
 ---
 
 ### 📌 Featured Portfolio Project
-- **[Entity Resolution & Record Linkage Framework](#)**: Machine learning pipeline developed as part of my USP MBA thesis to unify and fuzzy-match disconnected database entities.
+- **[Entity Resolution & Record Linkage Framework](https://github.com/pesouza3/record-linkage-brazilian-entities)**: Machine learning pipeline developed as part of my USP MBA thesis to unify and fuzzy-match disconnected database entities.
