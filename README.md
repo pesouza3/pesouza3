@@ -8,7 +8,7 @@
 - 🔭 **Current Role:** Senior Data Analyst & Process SME at IBM
 - 🎓 **Education:** MBA in Data Science & Analytics (USP/Esalq) | Specialization in Statistics & Data Science (UFF)
 - 💡 **Core Expertise:** Entity Resolution / Record Linkage, SQL Query Optimization, Python Data Pipelines, and Client Segmentation Architecture
-- 📫 **LinkedIn:** [linkedin.com/in/pedrosoaressouza](https://www.linkedin.com/in/pedro-soares-souza-66058843/)
+- 📫 **LinkedIn:** [linkedin.com/in/pedro-ssouza/)](https://www.linkedin.com/in/pedro-ssouza/)
 
 ---
 
