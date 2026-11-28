@@ -58,7 +58,7 @@ An end-to-end Business Analytics project analyzing the Starbucks Promotional Cam
 **Tech:** Python, Pandas, Scikit-learn, Statsmodels, SciPy, Plotly, Streamlit
 
 🔗 **[Explore the GitHub Repository](https://github.com/pesouza3/starbucks-promotional-ab-testing)**  
-🚀 **[Open the Live Interactive Dashboard](URL_DO_DASHBOARD)**
+🚀 **[Open the Live Interactive Dashboard](https://starbucks-promotional-ab-testing.streamlit.app/)**
 
 ### 2. Olist Sales & Marketing Analytics Engineering
 
